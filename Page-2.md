@@ -10,7 +10,7 @@ A link to [[Home#]]
 Some text
 
 Other link:
-![[assets/Anzoo.jpg]]
+[[assets/Anzoo.jpg]]
 
 Other link:
 ![img](assets/Anzoo.jpg)
