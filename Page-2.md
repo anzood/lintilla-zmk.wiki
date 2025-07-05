@@ -1,1 +1,1 @@
-I want to add a link to [Home](Home)
+I want to add a link to [Home](Home) or [[Home]]
